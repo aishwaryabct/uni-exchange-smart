@@ -65,13 +65,13 @@ import {
  */
 function resolveFirebaseConfig() {
   if (import.meta.env.DEV) {
-    const apiKey = import.meta.env["VITE_FIREBASE_DEV_API_KEY"];
-    const authDomain = import.meta.env["VITE_FIREBASE_DEV_AUTH_DOMAIN"];
-    const projectId = import.meta.env["VITE_FIREBASE_DEV_PROJECT_ID"];
-    const storageBucket = import.meta.env["VITE_FIREBASE_DEV_STORAGE_BUCKET"];
-    const messagingSenderId = import.meta.env["VITE_FIREBASE_DEV_MESSAGING_SENDER_ID"];
-    const appId = import.meta.env["VITE_FIREBASE_DEV_APP_ID"];
-    const measurementId = import.meta.env["VITE_FIREBASE_DEV_MEASUREMENT_ID"] || undefined;
+    const apiKey = import.meta.env.VITE_FIREBASE_DEV_API_KEY;
+    const authDomain = import.meta.env.VITE_FIREBASE_DEV_AUTH_DOMAIN;
+    const projectId = import.meta.env.VITE_FIREBASE_DEV_PROJECT_ID;
+    const storageBucket = import.meta.env.VITE_FIREBASE_DEV_STORAGE_BUCKET;
+    const messagingSenderId = import.meta.env.VITE_FIREBASE_DEV_MESSAGING_SENDER_ID;
+    const appId = import.meta.env.VITE_FIREBASE_DEV_APP_ID;
+    const measurementId = import.meta.env.VITE_FIREBASE_DEV_MEASUREMENT_ID || undefined;
 
     const missingKeys: string[] = [];
     if (!apiKey) missingKeys.push("VITE_FIREBASE_DEV_API_KEY");
@@ -111,13 +111,13 @@ function resolveFirebaseConfig() {
   }
 
   // Production build configuration
-  const apiKey = import.meta.env["VITE_FIREBASE_API_KEY"];
-  const authDomain = import.meta.env["VITE_FIREBASE_AUTH_DOMAIN"];
-  const projectId = import.meta.env["VITE_FIREBASE_PROJECT_ID"];
-  const storageBucket = import.meta.env["VITE_FIREBASE_STORAGE_BUCKET"];
-  const messagingSenderId = import.meta.env["VITE_FIREBASE_MESSAGING_SENDER_ID"];
-  const appId = import.meta.env["VITE_FIREBASE_APP_ID"];
-  const measurementId = import.meta.env["VITE_FIREBASE_MEASUREMENT_ID"] || undefined;
+  const apiKey = import.meta.env.VITE_FIREBASE_API_KEY;
+  const authDomain = import.meta.env.VITE_FIREBASE_AUTH_DOMAIN;
+  const projectId = import.meta.env.VITE_FIREBASE_PROJECT_ID;
+  const storageBucket = import.meta.env.VITE_FIREBASE_STORAGE_BUCKET;
+  const messagingSenderId = import.meta.env.VITE_FIREBASE_MESSAGING_SENDER_ID;
+  const appId = import.meta.env.VITE_FIREBASE_APP_ID;
+  const measurementId = import.meta.env.VITE_FIREBASE_MEASUREMENT_ID || undefined;
 
   return {
     apiKey: apiKey || "",
